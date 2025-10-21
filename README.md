@@ -1,0 +1,2 @@
+# TP5-API
+🚀 Galería Asíncrona de Los Simpsons  Proyecto final del módulo "Consumo de APIs en JavaScript". Desarrollé una aplicación web que muestra una galería de personajes aleatorios de The Simpsons API.  Características clave:  Asincronía y Promesas: Implementación avanzada de async/await y Promise.all() para realizar 6 peticiones HTTP simultáneas, optimizando el tiempo de carga.  Gestión de APIs: Uso de fetch() para obtener y procesar datos JSON.  UX: Incluye un loader durante la carga y manejo de errores para una mejor experiencia de usuario.
